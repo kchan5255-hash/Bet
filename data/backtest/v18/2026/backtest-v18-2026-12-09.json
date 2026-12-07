@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-09",
+  "venue": "HV",
+  "model": "v18",
+  "mode": "pre",
+  "races": [
+    {
+      "raceNo": 1,
+      "meta": {
+        "titleBlock": "第 1 場",
+        "className": "第五班",
+        "distance": 1200,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "11",
+          "name": "果然僥倖",
+          "prob": 11.69
+        },
+        {
+          "no": "1",
+          "name": "領航多福",
+          "prob": 9.5
+        },
+        {
+          "no": "8",
+          "name": "神異金剛",
+          "prob": 9.45
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:220"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 2,
+      "meta": {
+        "titleBlock": "第 2 場",
+        "className": "第四班",
+        "distance": 1650,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "7",
+          "name": "有情有義",
+          "prob": 13.85
+        },
+        {
+          "no": "11",
+          "name": "步風雷",
+          "prob": 9.89
+        },
+        {
+          "no": "8",
+          "name": "頑童",
+          "prob": 9.66
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "days-out-of-range:214"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 3,
+      "meta": {
+        "titleBlock": "第 3 場",
+        "className": "第四班",
+        "distance": 1200,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "10",
+          "name": "團結戰靈",
+          "prob": 11.25
+        },
+        {
+          "no": "4",
+          "name": "紅愛舍",
+          "prob": 10.46
+        },
+        {
+          "no": "9",
+          "name": "創寶駒",
+          "prob": 10
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "low-v9-t1-prob:13.9%"
+        ],
+        "v13RiskFlags": [
+          "no-consensus",
+          "v9-t1-prob<18%",
+          "days-out-of-range:220"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 4,
+      "meta": {
+        "titleBlock": "第 4 場",
+        "className": "第四班",
+        "distance": 1000,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "6",
+          "name": "長勝金剛",
+          "prob": 11.37
+        },
+        {
+          "no": "10",
+          "name": "天火同人",
+          "prob": 10.24
+        },
+        {
+          "no": "2",
+          "name": "巴閉王",
+          "prob": 9.7
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "no-consensus",
+          "v9-t1-prob<18%",
+          "days-out-of-range:413"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 5,
+      "meta": {
+        "titleBlock": "第 5 場",
+        "className": "第四班",
+        "distance": 1650,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "1",
+          "name": "知道穩勝",
+          "prob": 14.11
+        },
+        {
+          "no": "2",
+          "name": "深心星",
+          "prob": 11.9
+        },
+        {
+          "no": "3",
+          "name": "超開心",
+          "prob": 10.07
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "low-top1-shape:0.63"
+        ],
+        "v13RiskFlags": [
+          "days-out-of-range:238"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 6,
+      "meta": {
+        "titleBlock": "第 6 場",
+        "className": "第四班",
+        "distance": 1200,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "3",
+          "name": "跨境駿馬",
+          "prob": 12.34
+        },
+        {
+          "no": "8",
+          "name": "星光大道",
+          "prob": 11.2
+        },
+        {
+          "no": "2",
+          "name": "快樂神駒",
+          "prob": 10.44
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "low-t2-rel:0.40",
+          "low-body-rel:0.13",
+          "low-top1-shape:0.48"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:224"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 7,
+      "meta": {
+        "titleBlock": "第 7 場",
+        "className": "第三班",
+        "distance": 1650,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "8",
+          "name": "細水長流",
+          "prob": 12.09
+        },
+        {
+          "no": "10",
+          "name": "榮利雙收",
+          "prob": 11.83
+        },
+        {
+          "no": "5",
+          "name": "做好自己",
+          "prob": 10.38
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "no-consensus",
+          "v9-t1-prob<18%",
+          "days-out-of-range:304"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 8,
+      "meta": {
+        "titleBlock": "第 8 場",
+        "className": "第三班",
+        "distance": 1200,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "5",
+          "name": "財將",
+          "prob": 10.31
+        },
+        {
+          "no": "10",
+          "name": "勇霸龍",
+          "prob": 9.86
+        },
+        {
+          "no": "3",
+          "name": "踏雪尋梅",
+          "prob": 9.82
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "low-rel:0.33",
+          "low-body-rel:0.08",
+          "low-top1-shape:0.24"
+        ],
+        "v13RiskFlags": [
+          "no-consensus",
+          "v9-t1-prob<18%",
+          "days-out-of-range:245"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    },
+    {
+      "raceNo": 9,
+      "meta": {
+        "titleBlock": "第 9 場",
+        "className": "第二班",
+        "distance": 1800,
+        "going": "",
+        "course": "草地 - \"B\" 賽道 - 向後移欄"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "1",
+          "name": "太陽勇士",
+          "prob": 11.81
+        },
+        {
+          "no": "9",
+          "name": "一定超",
+          "prob": 10.37
+        },
+        {
+          "no": "7",
+          "name": "加州動員",
+          "prob": 9.95
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:210"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v18-skip"
+    }
+  ]
+}
