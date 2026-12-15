@@ -245,7 +245,8 @@
     "2026-12-02",
     "2026-12-06",
     "2026-12-09",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
   ],
   "byDate": {
     "2024-01-07": {
@@ -131985,8 +131986,430 @@
           "actualTop3": []
         }
       ]
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "mode": "pre",
+      "generatedAt": "2026-12-15T07:14:33.709Z",
+      "races": [
+        {
+          "raceNo": 1,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 2200,
+            "className": "第五班",
+            "titleBlock": "第 1 場"
+          },
+          "proTop3": [
+            {
+              "no": "7",
+              "name": "型到爆",
+              "prob": 11.03
+            },
+            {
+              "no": "8",
+              "name": "多利神駒",
+              "prob": 10.65
+            },
+            {
+              "no": "12",
+              "name": "幸運同行",
+              "prob": 9.81
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "bad-distance=2200m",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 2,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1000,
+            "className": "第五班",
+            "titleBlock": "第 2 場"
+          },
+          "proTop3": [
+            {
+              "no": "7",
+              "name": "增旺",
+              "prob": 10.3
+            },
+            {
+              "no": "5",
+              "name": "首駿",
+              "prob": 9.79
+            },
+            {
+              "no": "11",
+              "name": "洛河",
+              "prob": 8.99
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "bad-distance=1000m",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 3,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1200,
+            "className": "第四班",
+            "titleBlock": "第 3 場"
+          },
+          "proTop3": [
+            {
+              "no": "8",
+              "name": "老鼠斑",
+              "prob": 14.7
+            },
+            {
+              "no": "1",
+              "name": "可靠大師",
+              "prob": 13.22
+            },
+            {
+              "no": "12",
+              "name": "歷勝",
+              "prob": 9.5
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "no-pick",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 4,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1800,
+            "className": "第四班",
+            "titleBlock": "第 4 場"
+          },
+          "proTop3": [
+            {
+              "no": "11",
+              "name": "先到先得",
+              "prob": 12.73
+            },
+            {
+              "no": "9",
+              "name": "領航天子",
+              "prob": 11
+            },
+            {
+              "no": "10",
+              "name": "晉步贏",
+              "prob": 9.82
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "no-pick",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 5,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1200,
+            "className": "第四班",
+            "titleBlock": "第 5 場"
+          },
+          "proTop3": [
+            {
+              "no": "9",
+              "name": "維港激流",
+              "prob": 11.71
+            },
+            {
+              "no": "7",
+              "name": "天天更好",
+              "prob": 11.29
+            },
+            {
+              "no": "8",
+              "name": "心雄雄",
+              "prob": 9.86
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "no-pick",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 6,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1650,
+            "className": "第四班",
+            "titleBlock": "第 6 場"
+          },
+          "proTop3": [
+            {
+              "no": "10",
+              "name": "康昌之星",
+              "prob": 13.7
+            },
+            {
+              "no": "8",
+              "name": "紅海勁",
+              "prob": 9.64
+            },
+            {
+              "no": "2",
+              "name": "翠兒威威",
+              "prob": 9.5
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "bad-distance=1650m",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 7,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1200,
+            "className": "第四班",
+            "titleBlock": "第 7 場"
+          },
+          "proTop3": [
+            {
+              "no": "10",
+              "name": "銳目",
+              "prob": 12.62
+            },
+            {
+              "no": "11",
+              "name": "飛躍成就",
+              "prob": 10.69
+            },
+            {
+              "no": "3",
+              "name": "通情達理",
+              "prob": 9.14
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "no-pick",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 8,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1650,
+            "className": "第三班",
+            "titleBlock": "第 8 場"
+          },
+          "proTop3": [
+            {
+              "no": "6",
+              "name": "相映紅",
+              "prob": 13.15
+            },
+            {
+              "no": "3",
+              "name": "志滿同行",
+              "prob": 10.95
+            },
+            {
+              "no": "11",
+              "name": "競駿飛翔",
+              "prob": 10.05
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "bad-distance=1650m",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        },
+        {
+          "raceNo": 9,
+          "meta": {
+            "going": "好地",
+            "course": "草地 - \"C\" 賽道 - 向後移欄",
+            "distance": 1000,
+            "className": "第三班",
+            "titleBlock": "第 9 場"
+          },
+          "proTop3": [
+            {
+              "no": "7",
+              "name": "飛馬座",
+              "prob": 10.57
+            },
+            {
+              "no": "3",
+              "name": "駿馬之曲",
+              "prob": 10.33
+            },
+            {
+              "no": "8",
+              "name": "佐治傳奇",
+              "prob": 10.14
+            }
+          ],
+          "fieldSize": 12,
+          "gate": {
+            "action": "skip",
+            "tier": null,
+            "reason": "bad-distance=1000m",
+            "reasons": [],
+            "riskFlags": [],
+            "jtCombo": null,
+            "jWinRate": null,
+            "tWinRate": null,
+            "draw": null,
+            "class": null,
+            "lastBodyWeight": null,
+            "bodyDelta": null,
+            "v18Tier": null,
+            "boost": null
+          },
+          "recommend": null,
+          "actualTop3": []
+        }
+      ]
     }
   },
-  "generatedAt": "2026-12-12T02:59:32.631Z",
-  "notes": "V19 = V18 + distance filter (skip 1000/1650/2000+/unknown, +1.5 boost for 1400/1600). 10 races / 0 play (S=0 A=0 B=0). 三年連贏膽拖 ROI +52.6% / 盈虧 +$64,076 / 三年皆正 (2024 +38% / 2025 +64% / 2026 +57%)."
+  "generatedAt": "2026-12-15T07:14:33.837Z",
+  "notes": "V19 = V18 + distance filter (skip 1000/1650/2000+/unknown, +1.5 boost for 1400/1600). 9 races / 0 play (S=0 A=0 B=0). 三年連贏膽拖 ROI +52.6% / 盈虧 +$64,076 / 三年皆正 (2024 +38% / 2025 +64% / 2026 +57%)."
 }

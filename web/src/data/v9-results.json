@@ -45,7 +45,8 @@
     "2026-12-02",
     "2026-12-06",
     "2026-12-09",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
   ],
   "byDate": {
     "2026-05-03": {
@@ -172715,7 +172716,3254 @@
           ]
         }
       ]
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "venue": "HV",
+      "model": "v9-percentile-reliability",
+      "races": [
+        {
+          "raceNo": 1,
+          "v9Temp": 4.79,
+          "v9Top4": [
+            "7",
+            "8",
+            "12",
+            "1"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 2200,
+            "className": "第五班",
+            "coreDistance": false,
+            "topGap": 2.44,
+            "secondGap": 4.7,
+            "top2Reliability": 0.729,
+            "top2Suitability": 0.736,
+            "top1Shape": 0.625,
+            "top1Prob": 18
+          },
+          "runners": [
+            {
+              "no": "7",
+              "rank": 1,
+              "rawScore": 0.6735,
+              "modelProbability": 18,
+              "reliability": 0.727,
+              "groups": {
+                "formCycle": 0.7825,
+                "provenAbility": 0.61,
+                "suitability": 0.7508,
+                "raceShape": 0.625,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0763
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0577
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0297
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 2,
+              "rawScore": 0.6431,
+              "modelProbability": 15.56,
+              "reliability": 0.731,
+              "groups": {
+                "formCycle": 0.7425,
+                "provenAbility": 0.655,
+                "suitability": 0.7217,
+                "raceShape": 0.45,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0655
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.051
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0418
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 3,
+              "rawScore": 0.568,
+              "modelProbability": 10.86,
+              "reliability": 0.733,
+              "groups": {
+                "formCycle": 0.6325,
+                "provenAbility": 0.48,
+                "suitability": 0.77,
+                "raceShape": 0.375,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0621
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0358
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0175
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 4,
+              "rawScore": 0.5347,
+              "modelProbability": 9.26,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4504,
+                "provenAbility": 0.3975,
+                "suitability": 0.6496,
+                "raceShape": 0.7417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0652
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0224
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0184
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 5,
+              "rawScore": 0.4988,
+              "modelProbability": 7.8,
+              "reliability": 0.741,
+              "groups": {
+                "formCycle": 0.6125,
+                "provenAbility": 0.5675,
+                "suitability": 0.4808,
+                "raceShape": 0.25,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.035
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0304
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0182
+                }
+              ]
+            },
+            {
+              "no": "10",
+              "rank": 6,
+              "rawScore": 0.4891,
+              "modelProbability": 7.44,
+              "reliability": 0.603,
+              "groups": {
+                "formCycle": 0.5792,
+                "provenAbility": 0.5125,
+                "suitability": 0.4142,
+                "raceShape": 0.5,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0214
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0197
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0034
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 7,
+              "rawScore": 0.4759,
+              "modelProbability": 6.99,
+              "reliability": 0.717,
+              "groups": {
+                "formCycle": 0.6242,
+                "provenAbility": 0.54,
+                "suitability": 0.1958,
+                "raceShape": 0.5917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.07
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0335
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0128
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 8,
+              "rawScore": 0.4327,
+              "modelProbability": 5.68,
+              "reliability": 0.692,
+              "groups": {
+                "formCycle": 0.2917,
+                "provenAbility": 0.4075,
+                "suitability": 0.405,
+                "raceShape": 0.825,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0563
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0455
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.025
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 9,
+              "rawScore": 0.4145,
+              "modelProbability": 5.21,
+              "reliability": 0.711,
+              "groups": {
+                "formCycle": 0.405,
+                "provenAbility": 0.5625,
+                "suitability": 0.2625,
+                "raceShape": 0.425,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0546
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0257
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0169
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 10,
+              "rawScore": 0.3826,
+              "modelProbability": 4.47,
+              "reliability": 0.603,
+              "groups": {
+                "formCycle": 0.38,
+                "provenAbility": 0.3925,
+                "suitability": 0.3867,
+                "raceShape": 0.4,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0324
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.029
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0261
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 11,
+              "rawScore": 0.378,
+              "modelProbability": 4.37,
+              "reliability": 0.559,
+              "groups": {
+                "formCycle": 0.3533,
+                "provenAbility": 0.4325,
+                "suitability": 0.5158,
+                "raceShape": 0.1417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0502
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0396
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0182
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 12,
+              "rawScore": 0.3774,
+              "modelProbability": 4.36,
+              "reliability": 0.402,
+              "groups": {
+                "formCycle": 0.1462,
+                "provenAbility": 0.4425,
+                "suitability": 0.4471,
+                "raceShape": 0.675,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0955
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0245
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0155
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 2,
+          "v9Temp": 4.908,
+          "v9Top4": [
+            "4",
+            "5",
+            "7",
+            "6"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1000,
+            "className": "第五班",
+            "coreDistance": false,
+            "topGap": 3.21,
+            "secondGap": 0.64,
+            "top2Reliability": 0.714,
+            "top2Suitability": 0.778,
+            "top1Shape": 0.692,
+            "top1Prob": 17.07
+          },
+          "runners": [
+            {
+              "no": "4",
+              "rank": 1,
+              "rawScore": 0.6657,
+              "modelProbability": 17.07,
+              "reliability": 0.731,
+              "groups": {
+                "formCycle": 0.6717,
+                "provenAbility": 0.6175,
+                "suitability": 0.81,
+                "raceShape": 0.6917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.062
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0429
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0383
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 2,
+              "rawScore": 0.6232,
+              "modelProbability": 13.86,
+              "reliability": 0.696,
+              "groups": {
+                "formCycle": 0.615,
+                "provenAbility": 0.6575,
+                "suitability": 0.745,
+                "raceShape": 0.5833,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.049
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0378
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0287
+                }
+              ]
+            },
+            {
+              "no": "7",
+              "rank": 3,
+              "rawScore": 0.6135,
+              "modelProbability": 13.22,
+              "reliability": 0.636,
+              "groups": {
+                "formCycle": 0.7317,
+                "provenAbility": 0.5575,
+                "suitability": 0.6825,
+                "raceShape": 0.5917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0579
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0365
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0183
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 4,
+              "rawScore": 0.6108,
+              "modelProbability": 13.04,
+              "reliability": 0.692,
+              "groups": {
+                "formCycle": 0.755,
+                "provenAbility": 0.6175,
+                "suitability": 0.9258,
+                "raceShape": 0.1917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0852
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0638
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0617
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 5,
+              "rawScore": 0.5349,
+              "modelProbability": 8.98,
+              "reliability": 0.696,
+              "groups": {
+                "formCycle": 0.4542,
+                "provenAbility": 0.5175,
+                "suitability": 0.5333,
+                "raceShape": 0.7333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0467
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0115
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0067
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 6,
+              "rawScore": 0.4977,
+              "modelProbability": 7.49,
+              "reliability": 0.661,
+              "groups": {
+                "formCycle": 0.425,
+                "provenAbility": 0.5675,
+                "suitability": 0.4358,
+                "raceShape": 0.6333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0267
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0188
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0162
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 7,
+              "rawScore": 0.4371,
+              "modelProbability": 5.56,
+              "reliability": 0.559,
+              "groups": {
+                "formCycle": 0.3842,
+                "provenAbility": 0.4225,
+                "suitability": 0.1642,
+                "raceShape": 0.8333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0672
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0667
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.029
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 8,
+              "rawScore": 0.4185,
+              "modelProbability": 5.07,
+              "reliability": 0.714,
+              "groups": {
+                "formCycle": 0.3708,
+                "provenAbility": 0.5425,
+                "suitability": 0.4267,
+                "raceShape": 0.3333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0333
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0323
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0147
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 9,
+              "rawScore": 0.418,
+              "modelProbability": 5.06,
+              "reliability": 0.661,
+              "groups": {
+                "formCycle": 0.6392,
+                "provenAbility": 0.4275,
+                "suitability": 0.2792,
+                "raceShape": 0.2917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0442
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0417
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0348
+                }
+              ]
+            },
+            {
+              "no": "10",
+              "rank": 10,
+              "rawScore": 0.3825,
+              "modelProbability": 4.25,
+              "reliability": 0.636,
+              "groups": {
+                "formCycle": 0.3725,
+                "provenAbility": 0.3775,
+                "suitability": 0.4083,
+                "raceShape": 0.3833,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0319
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0294
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0233
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 11,
+              "rawScore": 0.3526,
+              "modelProbability": 3.67,
+              "reliability": 0.559,
+              "groups": {
+                "formCycle": 0.365,
+                "provenAbility": 0.3625,
+                "suitability": 0.2933,
+                "raceShape": 0.3917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0413
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0338
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.033
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 12,
+              "rawScore": 0.2923,
+              "modelProbability": 2.73,
+              "reliability": 0.402,
+              "groups": {
+                "formCycle": 0.2158,
+                "provenAbility": 0.3325,
+                "suitability": 0.2958,
+                "raceShape": 0.3417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.071
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0408
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0402
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 3,
+          "v9Temp": 3.843,
+          "v9Top4": [
+            "1",
+            "8",
+            "7",
+            "2"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1200,
+            "className": "第四班",
+            "coreDistance": true,
+            "topGap": 4.38,
+            "secondGap": 3.27,
+            "top2Reliability": 0.501,
+            "top2Suitability": 0.855,
+            "top1Shape": 0.542,
+            "top1Prob": 17.91
+          },
+          "runners": [
+            {
+              "no": "1",
+              "rank": 1,
+              "rawScore": 0.6967,
+              "modelProbability": 17.91,
+              "reliability": 0.669,
+              "groups": {
+                "formCycle": 0.7725,
+                "provenAbility": 0.685,
+                "suitability": 0.9092,
+                "raceShape": 0.5417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0818
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0681
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0444
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 2,
+              "rawScore": 0.6238,
+              "modelProbability": 13.53,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.7187,
+                "provenAbility": 0.625,
+                "suitability": 0.8017,
+                "raceShape": 0.6917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0518
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0453
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0262
+                }
+              ]
+            },
+            {
+              "no": "7",
+              "rank": 3,
+              "rawScore": 0.5519,
+              "modelProbability": 10.26,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.5254,
+                "provenAbility": 0.4375,
+                "suitability": 0.5967,
+                "raceShape": 0.775,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0742
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0145
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0113
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 4,
+              "rawScore": 0.5137,
+              "modelProbability": 8.86,
+              "reliability": 0.748,
+              "groups": {
+                "formCycle": 0.4725,
+                "provenAbility": 0.665,
+                "suitability": 0.2083,
+                "raceShape": 0.7417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0583
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0483
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0396
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 5,
+              "rawScore": 0.507,
+              "modelProbability": 8.64,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.5254,
+                "provenAbility": 0.4225,
+                "suitability": 0.5967,
+                "raceShape": 0.625,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0338
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0145
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.014
+                }
+              ]
+            },
+            {
+              "no": "10",
+              "rank": 6,
+              "rawScore": 0.4755,
+              "modelProbability": 7.65,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.5254,
+                "provenAbility": 0.4725,
+                "suitability": 0.5967,
+                "raceShape": 0.475,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0145
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0067
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.005
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 7,
+              "rawScore": 0.4583,
+              "modelProbability": 7.16,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.5254,
+                "provenAbility": 0.4525,
+                "suitability": 0.5967,
+                "raceShape": 0.425,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0202
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0145
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0086
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 8,
+              "rawScore": 0.4259,
+              "modelProbability": 6.33,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.5254,
+                "provenAbility": 0.4225,
+                "suitability": 0.5967,
+                "raceShape": 0.325,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0472
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0145
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.014
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 9,
+              "rawScore": 0.397,
+              "modelProbability": 5.66,
+              "reliability": 0.743,
+              "groups": {
+                "formCycle": 0.3292,
+                "provenAbility": 0.5625,
+                "suitability": 0.4417,
+                "raceShape": 0.2333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0533
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0427
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.015
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 10,
+              "rawScore": 0.3791,
+              "modelProbability": 5.28,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.3621,
+                "provenAbility": 0.465,
+                "suitability": 0.4892,
+                "raceShape": 0.2417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0697
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0165
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0063
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 11,
+              "rawScore": 0.3425,
+              "modelProbability": 4.59,
+              "reliability": 0.402,
+              "groups": {
+                "formCycle": 0.3071,
+                "provenAbility": 0.45,
+                "suitability": 0.0417,
+                "raceShape": 0.5917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0917
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0482
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0183
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 12,
+              "rawScore": 0.3143,
+              "modelProbability": 4.12,
+              "reliability": 0.583,
+              "groups": {
+                "formCycle": 0.4108,
+                "provenAbility": 0.34,
+                "suitability": 0.125,
+                "raceShape": 0.3333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.075
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0384
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0333
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 4,
+          "v9Temp": 4.096,
+          "v9Top4": [
+            "8",
+            "11",
+            "9",
+            "3"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1800,
+            "className": "第四班",
+            "coreDistance": true,
+            "topGap": 0.7,
+            "secondGap": 7.1,
+            "top2Reliability": 0.726,
+            "top2Suitability": 0.91,
+            "top1Shape": 0.3,
+            "top1Prob": 18.19
+          },
+          "runners": [
+            {
+              "no": "8",
+              "rank": 1,
+              "rawScore": 0.7233,
+              "modelProbability": 18.19,
+              "reliability": 0.729,
+              "groups": {
+                "formCycle": 0.9258,
+                "provenAbility": 0.65,
+                "suitability": 0.93,
+                "raceShape": 0.3,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.115
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0989
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0405
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 2,
+              "rawScore": 0.7138,
+              "modelProbability": 17.49,
+              "reliability": 0.722,
+              "groups": {
+                "formCycle": 0.65,
+                "provenAbility": 0.74,
+                "suitability": 0.8892,
+                "raceShape": 0.6667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0895
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0648
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0405
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 3,
+              "rawScore": 0.5866,
+              "modelProbability": 10.39,
+              "reliability": 0.636,
+              "groups": {
+                "formCycle": 0.715,
+                "provenAbility": 0.6,
+                "suitability": 0.5092,
+                "raceShape": 0.6,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.058
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.027
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.014
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 4,
+              "rawScore": 0.5681,
+              "modelProbability": 9.63,
+              "reliability": 0.74,
+              "groups": {
+                "formCycle": 0.7825,
+                "provenAbility": 0.4775,
+                "suitability": 0.6725,
+                "raceShape": 0.2667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0763
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0397
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0327
+                }
+              ]
+            },
+            {
+              "no": "10",
+              "rank": 5,
+              "rawScore": 0.4858,
+              "modelProbability": 6.87,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.2233,
+                "provenAbility": 0.505,
+                "suitability": 0.34,
+                "raceShape": 0.75,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0675
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0332
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.024
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 6,
+              "rawScore": 0.4854,
+              "modelProbability": 6.86,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.2717,
+                "provenAbility": 0.425,
+                "suitability": 0.3625,
+                "raceShape": 0.7667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.072
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0274
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0206
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 7,
+              "rawScore": 0.4635,
+              "modelProbability": 6.27,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.525,
+                "provenAbility": 0.4325,
+                "suitability": 0.52,
+                "raceShape": 0.5,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0122
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.003
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.003
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 8,
+              "rawScore": 0.4468,
+              "modelProbability": 5.86,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.4283,
+                "provenAbility": 0.34,
+                "suitability": 0.4525,
+                "raceShape": 0.5667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0288
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.018
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0086
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 9,
+              "rawScore": 0.4379,
+              "modelProbability": 5.65,
+              "reliability": 0.692,
+              "groups": {
+                "formCycle": 0.4867,
+                "provenAbility": 0.45,
+                "suitability": 0.3783,
+                "raceShape": 0.4667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.028
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0135
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0047
+                }
+              ]
+            },
+            {
+              "no": "7",
+              "rank": 10,
+              "rawScore": 0.4342,
+              "modelProbability": 5.57,
+              "reliability": 0.704,
+              "groups": {
+                "formCycle": 0.26,
+                "provenAbility": 0.665,
+                "suitability": 0.2825,
+                "raceShape": 0.6167,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0648
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.05
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0446
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 11,
+              "rawScore": 0.3458,
+              "modelProbability": 3.88,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.38,
+                "provenAbility": 0.38,
+                "suitability": 0.43,
+                "raceShape": 0.2,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.081
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0216
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0144
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 12,
+              "rawScore": 0.3094,
+              "modelProbability": 3.34,
+              "reliability": 0.583,
+              "groups": {
+                "formCycle": 0.3517,
+                "provenAbility": 0.335,
+                "suitability": 0.2333,
+                "raceShape": 0.3,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0613
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0446
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.04
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 5,
+          "v9Temp": 3.843,
+          "v9Top4": [
+            "7",
+            "9",
+            "4",
+            "10"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1200,
+            "className": "第四班",
+            "coreDistance": true,
+            "topGap": 2.29,
+            "secondGap": 0.75,
+            "top2Reliability": 0.696,
+            "top2Suitability": 0.745,
+            "top1Shape": 0.467,
+            "top1Prob": 13.98
+          },
+          "runners": [
+            {
+              "no": "7",
+              "rank": 1,
+              "rawScore": 0.6332,
+              "modelProbability": 13.98,
+              "reliability": 0.669,
+              "groups": {
+                "formCycle": 0.9017,
+                "provenAbility": 0.625,
+                "suitability": 0.6138,
+                "raceShape": 0.4667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.1004
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.03
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0228
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 2,
+              "rawScore": 0.5868,
+              "modelProbability": 11.69,
+              "reliability": 0.722,
+              "groups": {
+                "formCycle": 0.5392,
+                "provenAbility": 0.6375,
+                "suitability": 0.8767,
+                "raceShape": 0.3667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0753
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.033
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0267
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 3,
+              "rawScore": 0.5694,
+              "modelProbability": 10.94,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.555,
+                "provenAbility": 0.425,
+                "suitability": 0.6242,
+                "raceShape": 0.8167,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0855
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0186
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0135
+                }
+              ]
+            },
+            {
+              "no": "10",
+              "rank": 4,
+              "rawScore": 0.5649,
+              "modelProbability": 10.75,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.555,
+                "provenAbility": 0.48,
+                "suitability": 0.6242,
+                "raceShape": 0.7667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.072
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0186
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0066
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 5,
+              "rawScore": 0.5376,
+              "modelProbability": 9.68,
+              "reliability": 0.708,
+              "groups": {
+                "formCycle": 0.5467,
+                "provenAbility": 0.665,
+                "suitability": 0.49,
+                "raceShape": 0.5,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0396
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0117
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.002
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 6,
+              "rawScore": 0.5093,
+              "modelProbability": 8.68,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.555,
+                "provenAbility": 0.405,
+                "suitability": 0.6242,
+                "raceShape": 0.6167,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0315
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0186
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0171
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 7,
+              "rawScore": 0.4773,
+              "modelProbability": 7.68,
+              "reliability": 0.731,
+              "groups": {
+                "formCycle": 0.5075,
+                "provenAbility": 0.655,
+                "suitability": 0.345,
+                "raceShape": 0.4,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0372
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.031
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.02
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 8,
+              "rawScore": 0.4553,
+              "modelProbability": 7.05,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.555,
+                "provenAbility": 0.48,
+                "suitability": 0.6242,
+                "raceShape": 0.3667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.036
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0186
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0066
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 9,
+              "rawScore": 0.3927,
+              "modelProbability": 5.55,
+              "reliability": 0.497,
+              "groups": {
+                "formCycle": 0.2458,
+                "provenAbility": 0.38,
+                "suitability": 0.2879,
+                "raceShape": 0.7333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0635
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0467
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0424
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 10,
+              "rawScore": 0.3709,
+              "modelProbability": 5.1,
+              "reliability": 0.661,
+              "groups": {
+                "formCycle": 0.4025,
+                "provenAbility": 0.455,
+                "suitability": 0.3817,
+                "raceShape": 0.2167,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0567
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0244
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0237
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 11,
+              "rawScore": 0.361,
+              "modelProbability": 4.91,
+              "reliability": 0.497,
+              "groups": {
+                "formCycle": 0.2775,
+                "provenAbility": 0.35,
+                "suitability": 0.3638,
+                "raceShape": 0.5,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0556
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.036
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0272
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 12,
+              "rawScore": 0.3081,
+              "modelProbability": 4.01,
+              "reliability": 0.455,
+              "groups": {
+                "formCycle": 0.3592,
+                "provenAbility": 0.4425,
+                "suitability": 0.1446,
+                "raceShape": 0.25,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0711
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.05
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0352
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 6,
+          "v9Temp": 4.274,
+          "v9Top4": [
+            "10",
+            "2",
+            "4",
+            "8"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1650,
+            "className": "第四班",
+            "coreDistance": true,
+            "topGap": 9.19,
+            "secondGap": 1.78,
+            "top2Reliability": 0.696,
+            "top2Suitability": 0.917,
+            "top1Shape": 0.767,
+            "top1Prob": 21.76
+          },
+          "runners": [
+            {
+              "no": "10",
+              "rank": 1,
+              "rawScore": 0.7351,
+              "modelProbability": 21.76,
+              "reliability": 0.681,
+              "groups": {
+                "formCycle": 0.6933,
+                "provenAbility": 0.6675,
+                "suitability": 0.9492,
+                "raceShape": 0.7667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.1033
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0522
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0452
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 2,
+              "rawScore": 0.6067,
+              "modelProbability": 12.57,
+              "reliability": 0.711,
+              "groups": {
+                "formCycle": 0.5133,
+                "provenAbility": 0.6075,
+                "suitability": 0.8842,
+                "raceShape": 0.4333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0884
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.029
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0093
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 3,
+              "rawScore": 0.5709,
+              "modelProbability": 10.79,
+              "reliability": 0.681,
+              "groups": {
+                "formCycle": 0.6142,
+                "provenAbility": 0.5775,
+                "suitability": 0.765,
+                "raceShape": 0.2667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0609
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0327
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0308
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 4,
+              "rawScore": 0.5295,
+              "modelProbability": 9.04,
+              "reliability": 0.735,
+              "groups": {
+                "formCycle": 0.4883,
+                "provenAbility": 0.6425,
+                "suitability": 0.3858,
+                "raceShape": 0.7167,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0385
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0303
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0263
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 5,
+              "rawScore": 0.5215,
+              "modelProbability": 8.73,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.5521,
+                "provenAbility": 0.405,
+                "suitability": 0.5879,
+                "raceShape": 0.6833,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0495
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0171
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0132
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 6,
+              "rawScore": 0.4599,
+              "modelProbability": 6.71,
+              "reliability": 0.735,
+              "groups": {
+                "formCycle": 0.5433,
+                "provenAbility": 0.5625,
+                "suitability": 0.2983,
+                "raceShape": 0.4167,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0464
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0169
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0117
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 7,
+              "rawScore": 0.4322,
+              "modelProbability": 5.96,
+              "reliability": 0.72,
+              "groups": {
+                "formCycle": 0.4608,
+                "provenAbility": 0.4725,
+                "suitability": 0.3067,
+                "raceShape": 0.5417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0445
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0106
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0074
+                }
+              ]
+            },
+            {
+              "no": "7",
+              "rank": 8,
+              "rawScore": 0.4044,
+              "modelProbability": 5.3,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.5521,
+                "provenAbility": 0.43,
+                "suitability": 0.5879,
+                "raceShape": 0.2333,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.072
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0132
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0126
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 9,
+              "rawScore": 0.3913,
+              "modelProbability": 5.01,
+              "reliability": 0.402,
+              "groups": {
+                "formCycle": 0.3058,
+                "provenAbility": 0.465,
+                "suitability": 0.3292,
+                "raceShape": 0.6167,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0524
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0393
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0163
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 10,
+              "rawScore": 0.3903,
+              "modelProbability": 4.99,
+              "reliability": 0.559,
+              "groups": {
+                "formCycle": 0.5433,
+                "provenAbility": 0.4125,
+                "suitability": 0.1108,
+                "raceShape": 0.5667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0895
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0236
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0117
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 11,
+              "rawScore": 0.3766,
+              "modelProbability": 4.7,
+              "reliability": 0.497,
+              "groups": {
+                "formCycle": 0.4108,
+                "provenAbility": 0.315,
+                "suitability": 0.4542,
+                "raceShape": 0.3667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0499
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0241
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0187
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 12,
+              "rawScore": 0.363,
+              "modelProbability": 4.44,
+              "reliability": 0.455,
+              "groups": {
+                "formCycle": 0.3225,
+                "provenAbility": 0.4425,
+                "suitability": 0.3408,
+                "raceShape": 0.3917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0479
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0366
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0155
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 7,
+          "v9Temp": 3.843,
+          "v9Top4": [
+            "10",
+            "3",
+            "11",
+            "9"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1200,
+            "className": "第四班",
+            "coreDistance": true,
+            "topGap": 2.77,
+            "secondGap": 1.3,
+            "top2Reliability": 0.458,
+            "top2Suitability": 0.757,
+            "top1Shape": 0.45,
+            "top1Prob": 15.52
+          },
+          "runners": [
+            {
+              "no": "10",
+              "rank": 1,
+              "rawScore": 0.6698,
+              "modelProbability": 15.52,
+              "reliability": 0.583,
+              "groups": {
+                "formCycle": 0.745,
+                "provenAbility": 0.7275,
+                "suitability": 0.8717,
+                "raceShape": 0.45,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0743
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0612
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0546
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 2,
+              "rawScore": 0.6187,
+              "modelProbability": 12.75,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.7508,
+                "provenAbility": 0.57,
+                "suitability": 0.6421,
+                "raceShape": 0.7917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0788
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0301
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0213
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 3,
+              "rawScore": 0.5907,
+              "modelProbability": 11.45,
+              "reliability": 0.649,
+              "groups": {
+                "formCycle": 0.5633,
+                "provenAbility": 0.4775,
+                "suitability": 0.7992,
+                "raceShape": 0.65,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0598
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.03
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0158
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 4,
+              "rawScore": 0.54,
+              "modelProbability": 9.42,
+              "reliability": 0.497,
+              "groups": {
+                "formCycle": 0.535,
+                "provenAbility": 0.6075,
+                "suitability": 0.8567,
+                "raceShape": 0.2417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0713
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0517
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0258
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 5,
+              "rawScore": 0.5038,
+              "modelProbability": 8.2,
+              "reliability": 0.531,
+              "groups": {
+                "formCycle": 0.6575,
+                "provenAbility": 0.6175,
+                "suitability": 0.4833,
+                "raceShape": 0.2917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0417
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0394
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0282
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 6,
+              "rawScore": 0.4928,
+              "modelProbability": 7.86,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4425,
+                "provenAbility": 0.3825,
+                "suitability": 0.4796,
+                "raceShape": 0.7,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.054
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0212
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0069
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 7,
+              "rawScore": 0.4709,
+              "modelProbability": 7.22,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4425,
+                "provenAbility": 0.4125,
+                "suitability": 0.4796,
+                "raceShape": 0.6,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.027
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0158
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0069
+                }
+              ]
+            },
+            {
+              "no": "7",
+              "rank": 8,
+              "rawScore": 0.4396,
+              "modelProbability": 6.41,
+              "reliability": 0.621,
+              "groups": {
+                "formCycle": 0.4133,
+                "provenAbility": 0.5475,
+                "suitability": 0.4338,
+                "raceShape": 0.3917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0217
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0217
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0132
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 9,
+              "rawScore": 0.425,
+              "modelProbability": 6.06,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4425,
+                "provenAbility": 0.3825,
+                "suitability": 0.4796,
+                "raceShape": 0.45,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0212
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0135
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0069
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 10,
+              "rawScore": 0.4156,
+              "modelProbability": 5.84,
+              "reliability": 0.333,
+              "groups": {
+                "formCycle": 0.2675,
+                "provenAbility": 0.28,
+                "suitability": 0.2188,
+                "raceShape": 0.6917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0517
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0422
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0396
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 11,
+              "rawScore": 0.3858,
+              "modelProbability": 5.21,
+              "reliability": 0.661,
+              "groups": {
+                "formCycle": 0.3158,
+                "provenAbility": 0.5675,
+                "suitability": 0.1542,
+                "raceShape": 0.4917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0692
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.046
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0162
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 12,
+              "rawScore": 0.3212,
+              "modelProbability": 4.06,
+              "reliability": 0.681,
+              "groups": {
+                "formCycle": 0.4242,
+                "provenAbility": 0.4275,
+                "suitability": 0.1017,
+                "raceShape": 0.25,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0797
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.05
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.019
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 8,
+          "v9Temp": 3.843,
+          "v9Top4": [
+            "6",
+            "1",
+            "3",
+            "2"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1650,
+            "className": "第三班",
+            "coreDistance": true,
+            "topGap": 0.53,
+            "secondGap": 1.23,
+            "top2Reliability": 0.626,
+            "top2Suitability": 0.846,
+            "top1Shape": 0.642,
+            "top1Prob": 13.04
+          },
+          "runners": [
+            {
+              "no": "6",
+              "rank": 1,
+              "rawScore": 0.6326,
+              "modelProbability": 13.04,
+              "reliability": 0.649,
+              "groups": {
+                "formCycle": 0.4833,
+                "provenAbility": 0.7125,
+                "suitability": 0.8017,
+                "raceShape": 0.6417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0694
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0574
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0198
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 2,
+              "rawScore": 0.6218,
+              "modelProbability": 12.51,
+              "reliability": 0.603,
+              "groups": {
+                "formCycle": 0.7175,
+                "provenAbility": 0.5425,
+                "suitability": 0.8908,
+                "raceShape": 0.2917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0899
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0587
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0292
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 3,
+              "rawScore": 0.595,
+              "modelProbability": 11.28,
+              "reliability": 0.7,
+              "groups": {
+                "formCycle": 0.7617,
+                "provenAbility": 0.5925,
+                "suitability": 0.585,
+                "raceShape": 0.4417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0707
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.025
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0195
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 4,
+              "rawScore": 0.5875,
+              "modelProbability": 10.96,
+              "reliability": 0.531,
+              "groups": {
+                "formCycle": 0.7942,
+                "provenAbility": 0.6425,
+                "suitability": 0.5154,
+                "raceShape": 0.3917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0794
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0385
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0152
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 5,
+              "rawScore": 0.5528,
+              "modelProbability": 9.59,
+              "reliability": 0.72,
+              "groups": {
+                "formCycle": 0.52,
+                "provenAbility": 0.535,
+                "suitability": 0.7092,
+                "raceShape": 0.4917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0481
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0094
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": 0.0054
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 6,
+              "rawScore": 0.4731,
+              "modelProbability": 7.06,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4008,
+                "provenAbility": 0.3275,
+                "suitability": 0.3671,
+                "raceShape": 0.7417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0652
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0311
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0199
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 7,
+              "rawScore": 0.4715,
+              "modelProbability": 7.02,
+              "reliability": 0.669,
+              "groups": {
+                "formCycle": 0.4708,
+                "provenAbility": 0.53,
+                "suitability": 0.315,
+                "raceShape": 0.6917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0426
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0268
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0081
+                }
+              ]
+            },
+            {
+              "no": "9",
+              "rank": 8,
+              "rawScore": 0.465,
+              "modelProbability": 6.84,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4008,
+                "provenAbility": 0.3625,
+                "suitability": 0.3671,
+                "raceShape": 0.6917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0517
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0248
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0199
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 9,
+              "rawScore": 0.4441,
+              "modelProbability": 6.32,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4008,
+                "provenAbility": 0.3975,
+                "suitability": 0.3671,
+                "raceShape": 0.5917,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0248
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0199
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0185
+                }
+              ]
+            },
+            {
+              "no": "10",
+              "rank": 10,
+              "rawScore": 0.427,
+              "modelProbability": 5.91,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4008,
+                "provenAbility": 0.3775,
+                "suitability": 0.3671,
+                "raceShape": 0.5417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0221
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0199
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0119
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 11,
+              "rawScore": 0.3702,
+              "modelProbability": 4.76,
+              "reliability": 0.692,
+              "groups": {
+                "formCycle": 0.2483,
+                "provenAbility": 0.6325,
+                "suitability": 0.3475,
+                "raceShape": 0.1417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0679
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0502
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0358
+                }
+              ]
+            },
+            {
+              "no": "7",
+              "rank": 12,
+              "rawScore": 0.3676,
+              "modelProbability": 4.71,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4008,
+                "provenAbility": 0.3475,
+                "suitability": 0.3671,
+                "raceShape": 0.3417,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0428
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0275
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0199
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raceNo": 9,
+          "v9Temp": 3.843,
+          "v9Top4": [
+            "9",
+            "3",
+            "8",
+            "4"
+          ],
+          "signals": {
+            "fieldSize": 12,
+            "distance": 1000,
+            "className": "第三班",
+            "coreDistance": false,
+            "topGap": 0.51,
+            "secondGap": 0.62,
+            "top2Reliability": 0.528,
+            "top2Suitability": 0.688,
+            "top1Shape": 0.35,
+            "top1Prob": 12.38
+          },
+          "runners": [
+            {
+              "no": "9",
+              "rank": 1,
+              "rawScore": 0.5985,
+              "modelProbability": 12.38,
+              "reliability": 0.559,
+              "groups": {
+                "formCycle": 0.74,
+                "provenAbility": 0.7,
+                "suitability": 0.6829,
+                "raceShape": 0.35,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.06
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.048
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0366
+                }
+              ]
+            },
+            {
+              "no": "3",
+              "rank": 2,
+              "rawScore": 0.5875,
+              "modelProbability": 11.87,
+              "reliability": 0.497,
+              "groups": {
+                "formCycle": 0.53,
+                "provenAbility": 0.61,
+                "suitability": 0.6929,
+                "raceShape": 0.6667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": 0.0386
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0333
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0264
+                }
+              ]
+            },
+            {
+              "no": "8",
+              "rank": 3,
+              "rawScore": 0.5737,
+              "modelProbability": 11.25,
+              "reliability": 0.497,
+              "groups": {
+                "formCycle": 0.66,
+                "provenAbility": 0.5275,
+                "suitability": 0.6642,
+                "raceShape": 0.5667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "formCycle",
+                  "impact": 0.04
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0328
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0133
+                }
+              ]
+            },
+            {
+              "no": "4",
+              "rank": 4,
+              "rawScore": 0.5306,
+              "modelProbability": 9.53,
+              "reliability": 0.636,
+              "groups": {
+                "formCycle": 0.4758,
+                "provenAbility": 0.605,
+                "suitability": 0.4633,
+                "raceShape": 0.6667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0333
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0252
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0073
+                }
+              ]
+            },
+            {
+              "no": "10",
+              "rank": 5,
+              "rawScore": 0.5253,
+              "modelProbability": 9.34,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4308,
+                "provenAbility": 0.39,
+                "suitability": 0.5042,
+                "raceShape": 0.8,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.081
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0198
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0083
+                }
+              ]
+            },
+            {
+              "no": "11",
+              "rank": 6,
+              "rawScore": 0.4791,
+              "modelProbability": 7.82,
+              "reliability": 0.455,
+              "groups": {
+                "formCycle": 0.4908,
+                "provenAbility": 0.63,
+                "suitability": 0.4933,
+                "raceShape": 0.3667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": 0.0312
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0267
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0023
+                }
+              ]
+            },
+            {
+              "no": "7",
+              "rank": 7,
+              "rawScore": 0.4777,
+              "modelProbability": 7.78,
+              "reliability": 0.603,
+              "groups": {
+                "formCycle": 0.4217,
+                "provenAbility": 0.535,
+                "suitability": 0.2492,
+                "raceShape": 0.7667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0533
+                },
+                {
+                  "factor": "suitability",
+                  "impact": -0.0502
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0196
+                }
+              ]
+            },
+            {
+              "no": "2",
+              "rank": 8,
+              "rawScore": 0.4589,
+              "modelProbability": 7.24,
+              "reliability": 0.497,
+              "groups": {
+                "formCycle": 0.5525,
+                "provenAbility": 0.34,
+                "suitability": 0.6508,
+                "raceShape": 0.3667,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0384
+                },
+                {
+                  "factor": "suitability",
+                  "impact": 0.0302
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0267
+                }
+              ]
+            },
+            {
+              "no": "12",
+              "rank": 9,
+              "rawScore": 0.4583,
+              "modelProbability": 7.22,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4308,
+                "provenAbility": 0.405,
+                "suitability": 0.5042,
+                "raceShape": 0.55,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0171
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": 0.0135
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0083
+                }
+              ]
+            },
+            {
+              "no": "6",
+              "rank": 10,
+              "rawScore": 0.3782,
+              "modelProbability": 5.31,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4308,
+                "provenAbility": 0.335,
+                "suitability": 0.5042,
+                "raceShape": 0.3,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.054
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0297
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0083
+                }
+              ]
+            },
+            {
+              "no": "1",
+              "rank": 11,
+              "rawScore": 0.3738,
+              "modelProbability": 5.22,
+              "reliability": 0.725,
+              "groups": {
+                "formCycle": 0.4058,
+                "provenAbility": 0.5875,
+                "suitability": 0.0867,
+                "raceShape": 0.35,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "suitability",
+                  "impact": -0.0827
+                },
+                {
+                  "factor": "raceShape",
+                  "impact": -0.03
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0235
+                }
+              ]
+            },
+            {
+              "no": "5",
+              "rank": 12,
+              "rawScore": 0.3647,
+              "modelProbability": 5.04,
+              "reliability": 0.24,
+              "groups": {
+                "formCycle": 0.4308,
+                "provenAbility": 0.335,
+                "suitability": 0.5042,
+                "raceShape": 0.25,
+                "humanEdge": 0.5
+              },
+              "topFactors": [
+                {
+                  "factor": "raceShape",
+                  "impact": -0.0675
+                },
+                {
+                  "factor": "provenAbility",
+                  "impact": -0.0297
+                },
+                {
+                  "factor": "formCycle",
+                  "impact": -0.0083
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
-  "generatedAt": "2026-12-12T02:59:32.753Z"
+  "generatedAt": "2026-12-15T07:14:33.952Z"
 }
