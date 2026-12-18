@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-20",
+  "venue": "ST",
+  "model": "v19",
+  "mode": "pre",
+  "races": [
+    {
+      "raceNo": 1,
+      "meta": {
+        "titleBlock": "第 1 場",
+        "className": "第四班（條件限制）",
+        "distance": 1400,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "13",
+          "name": "銳行星",
+          "prob": 8.43
+        },
+        {
+          "no": "10",
+          "name": "博士生",
+          "prob": 7.85
+        },
+        {
+          "no": "12",
+          "name": "禪勝閃亮",
+          "prob": 7.62
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:225"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 2,
+      "meta": {
+        "titleBlock": "第 2 場",
+        "className": "第五班",
+        "distance": 1600,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "13",
+          "name": "神駒馬靈",
+          "prob": 10.07
+        },
+        {
+          "no": "7",
+          "name": "君達得",
+          "prob": 9.28
+        },
+        {
+          "no": "14",
+          "name": "快樂老撾",
+          "prob": 8.93
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "days-out-of-range:231"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 3,
+      "meta": {
+        "titleBlock": "第 3 場",
+        "className": "第四班",
+        "distance": 1000,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "14",
+          "name": "飛來霸",
+          "prob": 10.86
+        },
+        {
+          "no": "4",
+          "name": "常嚐發財",
+          "prob": 9.68
+        },
+        {
+          "no": "6",
+          "name": "綫路福星",
+          "prob": 7.49
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "no-consensus",
+          "v9-t1-prob<18%",
+          "days-out-of-range:245"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip-distance",
+      "v19": {
+        "action": "skip",
+        "reason": "bad-distance=1000m",
+        "v18Tier": null,
+        "v18Score": null
+      },
+      "v18": null
+    },
+    {
+      "raceNo": 4,
+      "meta": {
+        "titleBlock": "第 4 場",
+        "className": "第五班",
+        "distance": 1200,
+        "going": "",
+        "course": "全天候跑道"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "10",
+          "name": "爆熱",
+          "prob": 10.04
+        },
+        {
+          "no": "3",
+          "name": "勝利君子",
+          "prob": 9.43
+        },
+        {
+          "no": "7",
+          "name": "機械騎士",
+          "prob": 9.41
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "low-t2-rel:0.40",
+          "low-body-rel:0.38",
+          "low-top1-shape:0.40",
+          "low-draw-rel:0.38"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:228"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 5,
+      "meta": {
+        "titleBlock": "第 5 場",
+        "className": "第三班",
+        "distance": 1200,
+        "going": "",
+        "course": "全天候跑道"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "2",
+          "name": "錶之極光",
+          "prob": 14.46
+        },
+        {
+          "no": "7",
+          "name": "富心星",
+          "prob": 9.25
+        },
+        {
+          "no": "12",
+          "name": "競駿非凡",
+          "prob": 9.13
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "days-out-of-range:228"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 6,
+      "meta": {
+        "titleBlock": "第 6 場",
+        "className": "第四班",
+        "distance": 1400,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "1",
+          "name": "十二神將",
+          "prob": 12.15
+        },
+        {
+          "no": "14",
+          "name": "抱百嶺",
+          "prob": 9.13
+        },
+        {
+          "no": "4",
+          "name": "佛亮老撾",
+          "prob": 8.6
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "days-out-of-range:280"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 7,
+      "meta": {
+        "titleBlock": "第 7 場",
+        "className": "第四班",
+        "distance": 1600,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "11",
+          "name": "天蓬貓",
+          "prob": 9.44
+        },
+        {
+          "no": "14",
+          "name": "越駿齊歡",
+          "prob": 8.11
+        },
+        {
+          "no": "8",
+          "name": "帝豪先鋒",
+          "prob": 8.09
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:258"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 8,
+      "meta": {
+        "titleBlock": "第 8 場",
+        "className": "第三班",
+        "distance": 1400,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "3",
+          "name": "一世美麗",
+          "prob": 11.78
+        },
+        {
+          "no": "9",
+          "name": "建測羣英",
+          "prob": 9.35
+        },
+        {
+          "no": "4",
+          "name": "閃電小子",
+          "prob": 8.8
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:238"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 9,
+      "meta": {
+        "titleBlock": "第 9 場",
+        "className": "第三班",
+        "distance": 1400,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "7",
+          "name": "三軍勇將",
+          "prob": 10.6
+        },
+        {
+          "no": "12",
+          "name": "手機錶能",
+          "prob": 8.96
+        },
+        {
+          "no": "6",
+          "name": "文明戰士",
+          "prob": 8.96
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "v9-t1-prob<18%",
+          "days-out-of-range:238"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    },
+    {
+      "raceNo": 10,
+      "meta": {
+        "titleBlock": "第 10 場",
+        "className": "第二班",
+        "distance": 1200,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 12,
+      "proTop3": [
+        {
+          "no": "4",
+          "name": "扶搖勢勁",
+          "prob": 13.86
+        },
+        {
+          "no": "10",
+          "name": "輝煌精英",
+          "prob": 12.64
+        },
+        {
+          "no": "12",
+          "name": "跨境寶馬",
+          "prob": 11.89
+        }
+      ],
+      "recommendations": {
+        "action": "play",
+        "tiers": [
+          "v12-banker"
+        ],
+        "reasons": [
+          "v12-banker"
+        ],
+        "v12RiskFlags": [],
+        "v13RiskFlags": [
+          "days-out-of-range:252"
+        ]
+      },
+      "recommend": {
+        "bets": [
+          {
+            "source": "v12",
+            "tier": "banker",
+            "t1": "4",
+            "t2": "10",
+            "t3": "12",
+            "stakeMultiplier": 0.5
+          }
+        ],
+        "qinT12": {
+          "combo": "4,10",
+          "label": "4-10"
+        }
+      },
+      "actualTop3": [],
+      "model": "v19",
+      "v18": {
+        "tier": "A",
+        "score": 2.5,
+        "stakeMul": 1,
+        "reasons": [
+          "j-elite=15.1%",
+          "t-elite=10.1%",
+          "draw=4",
+          "class=2"
+        ],
+        "flags": [],
+        "jtCombo": "avg",
+        "jWinRate": 0.1509433962264151,
+        "tWinRate": 0.10101867572156197,
+        "draw": 4,
+        "class": 2,
+        "lastBodyWeight": 1100,
+        "bodyDelta": 11
+      },
+      "v19": {
+        "action": "play",
+        "tier": "A",
+        "stakeMul": 1,
+        "boost": null,
+        "v18Tier": "A",
+        "v18Score": 2.5
+      }
+    },
+    {
+      "raceNo": 11,
+      "meta": {
+        "titleBlock": "第 11 場",
+        "className": "第三班",
+        "distance": 1600,
+        "going": "",
+        "course": "草地 - \"C+3\" 賽道"
+      },
+      "fieldSize": 14,
+      "proTop3": [
+        {
+          "no": "14",
+          "name": "香港仔",
+          "prob": 9.77
+        },
+        {
+          "no": "3",
+          "name": "堅先生",
+          "prob": 9.28
+        },
+        {
+          "no": "2",
+          "name": "千帆駒",
+          "prob": 8.66
+        }
+      ],
+      "recommendations": {
+        "action": "skip",
+        "tiers": [],
+        "reasons": [],
+        "v12RiskFlags": [
+          "v9-gate-skip"
+        ],
+        "v13RiskFlags": [
+          "no-consensus",
+          "v9-t1-prob<18%",
+          "days-out-of-range:235"
+        ]
+      },
+      "recommend": null,
+      "actualTop3": [],
+      "model": "v19-skip",
+      "v19": {
+        "action": "skip",
+        "reason": "no-pick"
+      }
+    }
+  ]
+}
