@@ -133454,8 +133454,8 @@
     "2026-12-26": {
       "date": "2026-12-26",
       "venue": "ST",
-      "mode": "pre",
-      "generatedAt": "2026-12-24T16:58:43.403Z",
+      "mode": "post",
+      "generatedAt": "2026-12-26T10:50:54.441Z",
       "races": [
         {
           "raceNo": 1,
@@ -133501,7 +133501,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "9",
+            "14",
+            "13"
+          ]
         },
         {
           "raceNo": 2,
@@ -133547,7 +133551,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "3",
+            "2",
+            "12"
+          ]
         },
         {
           "raceNo": 3,
@@ -133593,7 +133601,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "3",
+            "2",
+            "8"
+          ]
         },
         {
           "raceNo": 4,
@@ -133639,7 +133651,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "7",
+            "1",
+            "13"
+          ]
         },
         {
           "raceNo": 5,
@@ -133685,7 +133701,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "14",
+            "4",
+            "9"
+          ]
         },
         {
           "raceNo": 6,
@@ -133731,7 +133751,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "1",
+            "7",
+            "6"
+          ]
         },
         {
           "raceNo": 7,
@@ -133777,7 +133801,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "9",
+            "10",
+            "5"
+          ]
         },
         {
           "raceNo": 8,
@@ -133823,7 +133851,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "3",
+            "11",
+            "4"
+          ]
         },
         {
           "raceNo": 9,
@@ -133869,7 +133901,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "2",
+            "5",
+            "14"
+          ]
         },
         {
           "raceNo": 10,
@@ -133915,7 +133951,11 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "4",
+            "14",
+            "7"
+          ]
         },
         {
           "raceNo": 11,
@@ -133961,11 +134001,15 @@
             "boost": null
           },
           "recommend": null,
-          "actualTop3": []
+          "actualTop3": [
+            "2",
+            "9",
+            "5"
+          ]
         }
       ]
     }
   },
-  "generatedAt": "2026-12-24T16:58:43.577Z",
+  "generatedAt": "2026-12-26T10:50:54.536Z",
   "notes": "V19 = V18 + distance filter (skip 1000/1650/2000+/unknown, +1.5 boost for 1400/1600). 11 races / 0 play (S=0 A=0 B=0). 三年連贏膽拖 ROI +52.6% / 盈虧 +$64,076 / 三年皆正 (2024 +38% / 2025 +64% / 2026 +57%)."
 }
